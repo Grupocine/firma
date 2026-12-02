@@ -12,6 +12,18 @@
         "Ebenezer: Los fantasmas de Navidad",
         "El gato con sombrero"
       ]
+    },
+    {
+      "desde": "2026-12-03",
+      "hasta": "2026-12-09",
+      "titulos": [
+        {"titulo": "Spider-Man: Un nuevo día", "sello": "estreno"},
+        {"titulo": "¡Behemoth! Una vida en piezas", "sello": "estreno"},
+        "La nueva Focker",
+        "Hechizo: Bienvenidos a Hexe",
+        "Los juegos del hambre: Amanecer en la cosecha",
+        "Ebenezer: Los fantasmas de Navidad"
+      ]
     }
   ]
 }
