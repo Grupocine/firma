@@ -2,18 +2,6 @@
   "enlace": "https://www.grupocine.com.uy",
   "semanas": [
     {
-      "desde": "2026-11-26",
-      "hasta": "2026-12-02",
-      "titulos": [
-        {"titulo": "La nueva Focker", "sello": "estreno"},
-        {"titulo": "Hechizo: Bienvenidos a Hexe", "sello": "estreno"},
-        {"titulo": "The Channeling", "sello": "estreno"},
-        "Los juegos del hambre: Amanecer en la cosecha",
-        "Ebenezer: Los fantasmas de Navidad",
-        "El gato con sombrero"
-      ]
-    },
-    {
       "desde": "2026-12-03",
       "hasta": "2026-12-09",
       "titulos": [
@@ -23,6 +11,18 @@
         "Hechizo: Bienvenidos a Hexe",
         "Los juegos del hambre: Amanecer en la cosecha",
         "Ebenezer: Los fantasmas de Navidad"
+      ]
+    },
+    {
+      "desde": "2026-12-10",
+      "hasta": "2026-12-16",
+      "titulos": [
+        {"titulo": "Terror en el Amazonas", "sello": "estreno"},
+        {"titulo": "Avengers: Doomsday", "sello": "pre-estreno"},
+        {"titulo": "Duna: Parte 3", "sello": "pre-estreno"},
+        "Hechizo: Bienvenidos a Hexe",
+        "La nueva Focker",
+        "Los juegos del hambre: Amanecer en la cosecha"
       ]
     }
   ]
