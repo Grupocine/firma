@@ -10,6 +10,23 @@
         "Hechizo: Bienvenidos a Hexe",
         "El gato con sombrero"
       ]
+    },
+    {
+      "desde": "2027-01-01",
+      "hasta": "2027-01-06",
+      "titulos": [
+        {
+          "titulo": "Jumanji: En el mundo real",
+          "sello": "estreno"
+        },
+        {
+          "titulo": "Angry Birds 3: La película",
+          "sello": "pre-estreno"
+        },
+        "Avengers: Doomsday",
+        "Hechizo: Bienvenidos a Hexe",
+        "Duna: Parte 3"
+      ]
     }
   ]
 }
